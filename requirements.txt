@@ -1,0 +1,2 @@
+telethon==1.46.0
+python-socks==3.2.2

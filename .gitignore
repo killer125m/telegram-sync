@@ -1,0 +1,9 @@
+config.json
+*.session
+*.session-journal
+sync_index.db
+sync/
+__pycache__/
+build/
+dist/
+*.spec
