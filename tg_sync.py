@@ -32,6 +32,13 @@ import time
 import urllib.parse
 from datetime import datetime
 
+# Windows 主控台預設 cp1252/cp950，印中文與 emoji 會 UnicodeEncodeError
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
 CHANNEL_TITLE = "MUSE同步"
 CAPTION_MARKER = "MUSESYNC1"
 MAX_FILE_SIZE = 2 * 1024 * 1024 * 1024  # 2GB
